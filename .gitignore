@@ -1,0 +1,129 @@
+
+# ==========================================
+# Dependencies
+# ==========================================
+node_modules/
+**/node_modules/
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ==========================================
+# Build Outputs
+# ==========================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Backend
+coverage/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# React + Vite
+# ==========================================
+.vite/
+vite.config.*.timestamp-*
+*.local
+
+# ==========================================
+# Runtime & Process Files
+# ==========================================
+pids/
+*.pid
+*.pid.lock
+*.seed
+
+# ==========================================
+# Cache & Temporary Files
+# ==========================================
+.cache/
+.tmp/
+temp/
+tmp/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.turbo/
+
+# ==========================================
+# Testing
+# ==========================================
+coverage/
+.nyc_output/
+
+# ==========================================
+# IDE & Editors
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Package Manager
+# ==========================================
+.npm/
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# ==========================================
+# Database & Local Data
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+data/
+uploads/
+
+# ==========================================
+# Server & Deployment
+# ==========================================
+.vercel/
+.netlify/
+.serverless/
+.docker/
+
+# ==========================================
+# TypeScript
+# ==========================================
+*.tsbuildinfo
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+.DLL
+*.bak
+*.orig
+*.rej
